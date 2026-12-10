@@ -70,3 +70,6 @@ Run `node --check assets/js/main.js` and `node --check assets/js/ui.js`. JSON an
 ## Customizing
 
 Edit wording in `assets/js/main.js`, branding in `assets/css/style.css`, and course/faculty/lab/notice/project entries in `assets/data/*.json`. Do not replace source-verified data with unverified entries. All external source links open in a separate tab; they may change.
+
+## Color refresh (DIU-inspired)
+The interface uses a DIU-inspired blue (#034EA2), deep navy (#073A76), green (#159B60), and clean white visual palette. This is an independent student project, not an official DIU property. Original project layout and interactivity are preserved.
