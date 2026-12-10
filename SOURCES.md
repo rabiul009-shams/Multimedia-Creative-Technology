@@ -20,4 +20,4 @@ Google Fonts (DM Sans, Space Grotesk) load from Google Fonts and fall back to sy
 
 ## Institutional design refresh imagery
 
-Homepage hero references the DIU campus image from Wikimedia Commons: [Daffodil International University Main Building](https://upload.wikimedia.org/wikipedia/commons/2/29/Daffodil_International_University_6.jpg), surfaced via the [Wikimedia Commons/Wikipedia DIU entry](https://en.wikipedia.org/wiki/Daffodil_International_University). Verify the file page license/author before redistributing a downloaded copy. The current site uses a remote image URL when local image is not present. Not an official DIU website.
+Homepage hero references [Daffodil International University Campus.jpg](https://commons.wikimedia.org/wiki/File:Daffodil_International_University_Campus.jpg) (image attributed on Wikimedia Commons to Daffodil International University; Commons lists CC0 1.0). The image is hosted externally by Wikimedia Commons and is not included in the project ZIP. The page uses a blue fallback when unavailable. This project is not an official DIU website.
