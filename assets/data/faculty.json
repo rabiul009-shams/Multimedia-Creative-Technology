@@ -56,10 +56,24 @@
     "photoSource": "DIU official faculty directory"
   },
   {
+    "name": "Mr. Mirza Mohtashim Alam",
+    "role": "Lecturer (Study Leave)",
+    "url": "https://faculty.daffodilvarsity.edu.bd/teachers/mct.html",
+    "photo": "https://faculty.daffodilvarsity.edu.bd/images/teacher/4b8412a9c3614bc2e165339aefe01238.jpg",
+    "photoSource": "DIU official MCT faculty directory"
+  },
+  {
     "name": "Mr. S M Monowar Kayser",
     "role": "Lecturer",
     "url": "https://faculty.daffodilvarsity.edu.bd/teachers/mct.html",
     "photo": "https://faculty.daffodilvarsity.edu.bd/images/teacher/4c56a658ddc11883738621dcb4e4002f.jpg",
     "photoSource": "DIU official faculty directory"
+  },
+  {
+    "name": "Mr. Md Shafikul Islam",
+    "role": "Lecturer",
+    "url": "https://faculty.daffodilvarsity.edu.bd/teachers/mct.html",
+    "photo": "https://faculty.daffodilvarsity.edu.bd/images/teacher/5df986003359f5f10c1a800748df8fc3.jpg",
+    "photoSource": "DIU official MCT faculty directory"
   }
 ]

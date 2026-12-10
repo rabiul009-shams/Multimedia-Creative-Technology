@@ -35,3 +35,7 @@ Homepage hero references [Daffodil International University Campus.jpg](https://
 - Faculty portrait URLs on the faculty page are linked from the official DIU faculty directory.
 - Additional representative photographs used across the site are from DIU MCT laboratory gallery pages and Wikimedia Commons campus images, as already credited in the project.
 - Some pages intentionally use representative department/lab photos when no verified event-specific image was bundled in the project.
+
+
+## December 2026 faculty directory expansion
+- The published DIU MCT teacher directory also lists Mr. Mirza Mohtashim Alam (Lecturer, study leave) and Mr. Md Shafikul Islam (Lecturer). Their publicly linked portraits are used with their directory entries.

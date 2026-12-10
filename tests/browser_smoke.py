@@ -30,7 +30,7 @@ with sync_playwright() as p:
    assert 'q=motion' in page.url
    page.locator('#course-clear').click();assert page.locator('tbody tr').count()==22
   if slug=='faculty':
-   assert page.locator('.faculty-card').count()==9
+   assert page.locator('.faculty-card').count()==11
    page.locator('#faculty-search').fill('Salah');assert page.locator('.faculty-card').count()==1
   if slug=='projects':
    assert page.locator('#project-list article').count()==6

@@ -18,7 +18,7 @@ for f in html:
 for f in (p/'assets/data').glob('*.json'):
  assert isinstance(json.loads(f.read_text()),list)
 assert len(json.loads((p/'assets/data/courses.json').read_text()))==22
-assert len(json.loads((p/'assets/data/faculty.json').read_text()))==9
+assert len(json.loads((p/'assets/data/faculty.json').read_text()))==11
 assert len(json.loads((p/'assets/data/labs.json').read_text()))==7
 assert len(json.loads((p/'assets/data/notices.json').read_text()))==7
 assert len(json.loads((p/'assets/data/projects.json').read_text()))==6
