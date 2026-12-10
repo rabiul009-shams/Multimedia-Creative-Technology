@@ -21,3 +21,11 @@ Google Fonts (DM Sans, Space Grotesk) load from Google Fonts and fall back to sy
 ## Institutional design refresh imagery
 
 Homepage hero references [Daffodil International University Campus.jpg](https://commons.wikimedia.org/wiki/File:Daffodil_International_University_Campus.jpg) (image attributed on Wikimedia Commons to Daffodil International University; Commons lists CC0 1.0). The image is hosted externally by Wikimedia Commons and is not included in the project ZIP. The page uses a blue fallback when unavailable. This project is not an official DIU website.
+
+## Photographs added to the site (10 December 2026)
+
+- **Homepage hero — DIU Campus (2023)**: [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Daffodil_International_University_Campus.jpg), source DIU; uploaded by 0ximjub43r. **CC0 1.0** as stated on Commons. Externally loaded.
+- **Department introduction / About — DIU Campus (2026)**: [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Daffodil_International_University_Campus.png), photographer 0ximjub43r. **CC0 1.0** as stated on Commons. Externally loaded.
+- **Lab gallery pictures**: Original photographs are referenced from the **DIU official MCT lab gallery** (webbackend.daffodilvarsity.edu.bd) and are not redistributed as bundled files. Photos belong to their respective owners. Check [official facility pages](https://daffodilvarsity.edu.bd/lab-facilities/mct) for original captions and current permissions before redistributing. A few photos are **representative MCT lab images**, not confirmed photos of the specific named facility. When official photos do not load, the original local SVG artwork appears instead.
+- **Faculty photos**: Deliberately not embedded without verified matching identity and image rights. Refer to the [official faculty directory](https://faculty.daffodilvarsity.edu.bd/teachers/mct.html).
+- **Student Showcase and Events**: Existing illustration placeholders continue to represent *sample concepts*, not actual student works or documentary event pictures.

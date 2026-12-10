@@ -27,3 +27,20 @@ body.dark .site-header,body.dark .uni-quick-grid,body.dark .uni-quick,body.dark 
 @media(max-width:900px){.site-header,.header-inner{min-height:78px}.brand .uni-brand-symbol{width:44px;height:44px;font-size:16px}.brand strong{font-size:14px}.brand small{font-size:7px}.uni-about-grid,.uni-programme,.uni-notice-layout{grid-template-columns:1fr}.uni-hero{min-height:495px}.uni-hero-inner{padding:75px 0 65px}.uni-hero-shade{background:linear-gradient(90deg,rgba(2,36,68,.96),rgba(2,42,74,.64))}.uni-community{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.shell{width:calc(100% - 36px)}.notice-strip{font-size:9px;letter-spacing:0}.site-header,.header-inner{min-height:74px}.uni-hero h1{font-size:38px}.uni-hero-inner>p{font-size:15px}.uni-overline{font-size:10px}.uni-hero-credit{margin-top:38px}.uni-quick-wrap{margin-top:0}.uni-quick-grid,.uni-fields,.uni-community{grid-template-columns:1fr}.uni-quick{border-right:0;border-bottom:1px solid #e7edf1;padding:17px}.uni-introduction{padding-top:63px}.section{padding:61px 0}.uni-section-title{align-items:flex-start;flex-direction:column}.uni-programme-section,.uni-notice-section{padding:65px 0}.uni-programme-main,.uni-programme-side{padding:27px 24px}.uni-programme-pills{gap:11px}.uni-field{min-height:225px}.uni-hero-actions .btn{width:100%}.uni-cta{padding:52px 0}.uni-cta-actions{width:100%}.uni-cta-actions .btn{width:100%}.uni-quick-arrow{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.uni-field,.card{transition:none!important;transform:none!important}}
+
+/* University photography placements – 2026-12-10 */
+.uni-field{overflow:hidden;padding-top:0!important}
+.uni-field-photo{height:154px;margin:0 -1px 22px;overflow:hidden;background:#e2ecf0}
+.uni-field-photo img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.uni-field:hover .uni-field-photo img{transform:scale(1.035)}
+.uni-field>.uni-field-number,.uni-field>.uni-field-icon,.uni-field>h3,.uni-field>p,.uni-field>.uni-field-link{margin-left:26px;margin-right:26px}
+.uni-community-card{padding-top:0!important;overflow:hidden}
+.uni-community-photo{height:148px;margin:0 -32px 26px;background:#e0ebef}
+.uni-community-photo img{width:100%;height:100%;object-fit:cover}
+.lab-photo-credit{display:block;font-size:11px;color:#627a88;margin-bottom:11px}
+.card-image img{object-fit:cover}
+@media(max-width:600px){.uni-field-photo{height:185px}.uni-community-photo{height:185px}}
+.uni-field{padding-left:0!important;padding-right:0!important;padding-bottom:25px!important}
+.uni-field-photo{margin-left:0;margin-right:0;flex-shrink:0}
+.uni-field>.uni-field-number,.uni-field>.uni-field-icon,.uni-field>h3,.uni-field>p,.uni-field>.uni-field-link{margin-left:23px;margin-right:23px}
+.uni-community-photo{flex-shrink:0}
