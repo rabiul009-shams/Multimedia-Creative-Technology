@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Beyond Reality",
+    "category": "AR/VR",
+    "description": "Immersive interaction and world-building",
+    "image": "assets/images/project-vr.svg",
+    "status": "Illustrative concept \u2014 not attributed to DIU students"
+  },
+  {
+    "title": "Form & Feeling",
+    "category": "3D & Animation",
+    "description": "Character forms and material storytelling",
+    "image": "assets/images/project-form.svg",
+    "status": "Illustrative concept \u2014 not attributed to DIU students"
+  },
+  {
+    "title": "Frames of Tomorrow",
+    "category": "Film & Motion",
+    "description": "Cinematic composition and motion language",
+    "image": "assets/images/project-film.svg",
+    "status": "Illustrative concept \u2014 not attributed to DIU students"
+  },
+  {
+    "title": "Signal / Noise",
+    "category": "Graphic Design",
+    "description": "Editorial typography and experimental grids",
+    "image": "assets/images/project-design.svg",
+    "status": "Illustrative concept \u2014 not attributed to DIU students"
+  },
+  {
+    "title": "Playstate 01",
+    "category": "Game Design",
+    "description": "Interactive world design exploration",
+    "image": "assets/images/project-game.svg",
+    "status": "Illustrative concept \u2014 not attributed to DIU students"
+  },
+  {
+    "title": "Human Interface",
+    "category": "UI/UX",
+    "description": "Accessible interface and product journey study",
+    "image": "assets/images/project-ui.svg",
+    "status": "Illustrative concept \u2014 not attributed to DIU students"
+  }
+]

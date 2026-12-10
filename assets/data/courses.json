@@ -1,0 +1,178 @@
+[
+  {
+    "code": "0212-111",
+    "title": "Fundamental of Graphic Design",
+    "credits": 3,
+    "semester": 1,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0212-112",
+    "title": "Fundamental of Graphic Design Lab",
+    "credits": 1,
+    "semester": 1,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0213-113",
+    "title": "Drawing & Sketching",
+    "credits": 3,
+    "semester": 1,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0611-111",
+    "title": "Computer Fundamentals",
+    "credits": 3,
+    "semester": 1,
+    "area": "Technology",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0231-111",
+    "title": "English 1",
+    "credits": 3,
+    "semester": 1,
+    "area": "Foundation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0219-125",
+    "title": "Creative Writing",
+    "credits": 3,
+    "semester": 2,
+    "area": "Media",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0213-123",
+    "title": "Composition Study",
+    "credits": 3,
+    "semester": 2,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0212-127",
+    "title": "Principles and Elements of Design",
+    "credits": 3,
+    "semester": 2,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0212-128",
+    "title": "Principles and Elements of Design with Lab",
+    "credits": 1,
+    "semester": 2,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0231-121",
+    "title": "English 2",
+    "credits": 3,
+    "semester": 2,
+    "area": "Foundation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0211-217",
+    "title": "Motion Graphics",
+    "credits": 3,
+    "semester": 3,
+    "area": "Animation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0613-121",
+    "title": "Structured Programming",
+    "credits": 3,
+    "semester": 3,
+    "area": "Technology",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0613-122",
+    "title": "Structured Programming Lab",
+    "credits": 1,
+    "semester": 3,
+    "area": "Technology",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0213-224",
+    "title": "Figure Drawing",
+    "credits": 1,
+    "semester": 3,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "2011-223",
+    "title": "Film Studies & Appreciation",
+    "credits": 3,
+    "semester": 3,
+    "area": "Media",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0541-111",
+    "title": "Mathematics 1 (Fundamental of Mathematics)",
+    "credits": 3,
+    "semester": 3,
+    "area": "Foundation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0613-329",
+    "title": "Immersive Learning",
+    "credits": 3,
+    "semester": 4,
+    "area": "Technology",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0613-314",
+    "title": "User Interface & Experience Design",
+    "credits": 1,
+    "semester": 4,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0212-219",
+    "title": "3D Design and Modeling",
+    "credits": 3,
+    "semester": 4,
+    "area": "Animation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0211-211",
+    "title": "2D Animation",
+    "credits": 3,
+    "semester": 4,
+    "area": "Animation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0211-212",
+    "title": "2D Animation Lab",
+    "credits": 1,
+    "semester": 4,
+    "area": "Animation",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  },
+  {
+    "code": "0212-213",
+    "title": "Basic Typography Design",
+    "credits": 3,
+    "semester": 4,
+    "area": "Design",
+    "source": "DIU Fall 2025 Course Offer (historical sample)"
+  }
+]

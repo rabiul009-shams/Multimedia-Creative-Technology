@@ -1,0 +1,51 @@
+[
+  {
+    "name": "3D Animation Lab 1",
+    "location": "1018, Knowledge Tower",
+    "description": "3D modelling, animation pipelines and production workflows",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct/threed-animation-lab-one",
+    "image": "assets/images/lab-model.svg"
+  },
+  {
+    "name": "Visual Arts & Communication Lab",
+    "location": "1019, Knowledge Tower",
+    "description": "Visual communication, illustration and digital design",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct/visual_arts_and_communication_lab",
+    "image": "assets/images/lab-design.svg"
+  },
+  {
+    "name": "Game & AR/VR Development Lab",
+    "location": "1015, Knowledge Tower",
+    "description": "Game creation and immersive interactive experiences",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct/game-and-ar-vr-development-lab",
+    "image": "assets/images/lab-vr.svg"
+  },
+  {
+    "name": "3D Animation Lab 2",
+    "location": "1018, Knowledge Tower (AB-04)",
+    "description": "Character animation, visual development and 3D techniques",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct/threed-animation-lab-two",
+    "image": "assets/images/lab-model.svg"
+  },
+  {
+    "name": "Professional Development Lab",
+    "location": "1020, Knowledge Tower (AB-04)",
+    "description": "Portfolio development and industry skills",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct/professional_development_lab",
+    "image": "assets/images/lab-design.svg"
+  },
+  {
+    "name": "Innovation Lab",
+    "location": "Bonomaya (as listed by DIU)",
+    "description": "Prototyping and interdisciplinary creative research",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct",
+    "image": "assets/images/lab-vr.svg"
+  },
+  {
+    "name": "Film Studio / Media Lab",
+    "location": "Gym Building, DIU DSC",
+    "description": "Media production and film studio practice",
+    "url": "https://daffodilvarsity.edu.bd/lab-facilities/mct/film-studio-media-lab",
+    "image": "assets/images/lab-film.svg"
+  }
+]
