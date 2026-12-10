@@ -73,3 +73,7 @@ Edit wording in `assets/js/main.js`, branding in `assets/css/style.css`, and cou
 
 ## Color refresh (DIU-inspired)
 The interface uses a DIU-inspired blue (#034EA2), deep navy (#073A76), green (#159B60), and clean white visual palette. This is an independent student project, not an official DIU property. Original project layout and interactivity are preserved.
+
+## University design refresh (December 2026)
+
+Institutional academic presentation: formal header, programme cards, faculty/lab links and notices, campus photography with a full blue fallback. The illustration-based demo is replaced on the home page; other pages retain their data and interactive filters. CSS overrides are in `assets/css/university.css`. Campus photo should be licensed/attributed and bundled locally when permission permits.

@@ -17,3 +17,7 @@ Checked **10 December 2026**. Dates and institutional information can change. Of
 All assets under `assets/images/` are **original SVG artwork programmatically authored for this project**, including monogram, lab theme art and project concept art. No externally sourced photographs or trademarked DIU logo are bundled. Editorial illustrations are not documentary photographs and should not be captioned as real DIU student/faculty/lab pictures.
 
 Google Fonts (DM Sans, Space Grotesk) load from Google Fonts and fall back to system fonts. Lucide icon library is referenced from its publicly available distribution and used subject to its license (ISC); production deployment should pin and vendor a tested copy if full offline availability is required.
+
+## Institutional design refresh imagery
+
+Homepage hero references the DIU campus image from Wikimedia Commons: [Daffodil International University Main Building](https://upload.wikimedia.org/wikipedia/commons/2/29/Daffodil_International_University_6.jpg), surfaced via the [Wikimedia Commons/Wikipedia DIU entry](https://en.wikipedia.org/wiki/Daffodil_International_University). Verify the file page license/author before redistributing a downloaded copy. The current site uses a remote image URL when local image is not present. Not an official DIU website.
