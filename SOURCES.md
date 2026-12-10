@@ -30,5 +30,8 @@ Homepage hero references [Daffodil International University Campus.jpg](https://
 - **Faculty photos**: Deliberately not embedded without verified matching identity and image rights. Refer to the [official faculty directory](https://faculty.daffodilvarsity.edu.bd/teachers/mct.html).
 - **Student Showcase and Events**: Existing illustration placeholders continue to represent *sample concepts*, not actual student works or documentary event pictures.
 
-## Faculty portraits
-The faculty page uses portrait image URLs from the [DIU official MCT teacher directory](https://faculty.daffodilvarsity.edu.bd/teachers/mct.html), matched by the order and names on that page (checked 10 December 2026). The university retains its image rights. Images are linked to the original source, not claimed as original artwork. If a remote image is unavailable, the website shows initials as a fallback.
+
+## Faculty portraits and additional representative photos
+- Faculty portrait URLs on the faculty page are linked from the official DIU faculty directory.
+- Additional representative photographs used across the site are from DIU MCT laboratory gallery pages and Wikimedia Commons campus images, as already credited in the project.
+- Some pages intentionally use representative department/lab photos when no verified event-specific image was bundled in the project.

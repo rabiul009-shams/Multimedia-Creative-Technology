@@ -3,42 +3,48 @@
     "title": "Beyond Reality",
     "category": "AR/VR",
     "description": "Immersive interaction and world-building",
-    "image": "assets/images/project-vr.svg",
-    "status": "Illustrative concept \u2014 not attributed to DIU students"
+    "image": "https://webbackend.daffodilvarsity.edu.bd/labGallery/971467b8ffa3fa6d762b0d8557678fc1.webp",
+    "status": "Representative department/lab photo for a demo showcase concept",
+    "alt": "DIU MCT Game & AR/VR Development Lab representative photo"
   },
   {
     "title": "Form & Feeling",
     "category": "3D & Animation",
     "description": "Character forms and material storytelling",
-    "image": "assets/images/project-form.svg",
-    "status": "Illustrative concept \u2014 not attributed to DIU students"
+    "image": "https://webbackend.daffodilvarsity.edu.bd/labGallery/030615433a0c513e63a6622869e792e3.webp",
+    "status": "Representative department/lab photo for a demo showcase concept",
+    "alt": "DIU MCT 3D Animation Lab representative photo"
   },
   {
     "title": "Frames of Tomorrow",
     "category": "Film & Motion",
     "description": "Cinematic composition and motion language",
-    "image": "assets/images/project-film.svg",
-    "status": "Illustrative concept \u2014 not attributed to DIU students"
+    "image": "https://webbackend.daffodilvarsity.edu.bd/labGallery/5217b2e307cecf2a831cf8e31c144b68.webp",
+    "status": "Representative department/lab photo for a demo showcase concept",
+    "alt": "DIU MCT Film Studio / Media Lab representative photo"
   },
   {
     "title": "Signal / Noise",
     "category": "Graphic Design",
     "description": "Editorial typography and experimental grids",
-    "image": "assets/images/project-design.svg",
-    "status": "Illustrative concept \u2014 not attributed to DIU students"
+    "image": "https://webbackend.daffodilvarsity.edu.bd/labGallery/32cb5052b0026af7565e2c000da399d6.webp",
+    "status": "Representative department/lab photo for a demo showcase concept",
+    "alt": "DIU MCT Visual Arts & Communication Lab representative photo"
   },
   {
     "title": "Playstate 01",
     "category": "Game Design",
     "description": "Interactive world design exploration",
-    "image": "assets/images/project-game.svg",
-    "status": "Illustrative concept \u2014 not attributed to DIU students"
+    "image": "https://webbackend.daffodilvarsity.edu.bd/labGallery/a5de864577674f60f8a6f4074e091088.webp",
+    "status": "Representative department/lab photo for a demo showcase concept",
+    "alt": "DIU MCT Innovation Lab representative photo"
   },
   {
     "title": "Human Interface",
     "category": "UI/UX",
     "description": "Accessible interface and product journey study",
-    "image": "assets/images/project-ui.svg",
-    "status": "Illustrative concept \u2014 not attributed to DIU students"
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Daffodil_International_University_Campus.png?width=1200",
+    "status": "Representative department/lab photo for a demo showcase concept",
+    "alt": "Daffodil International University campus photograph used as a representative academic environment image"
   }
 ]
